@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy hour map, San Francisco</title>
+  <meta name="description" content="What's on happy hour in San Francisco right now, ranked by how much you save, with every deal linked to the venue's own menu.">
+  <!-- Kept out of search until you are happy with the deal list. Remove this line to let it be indexed. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F2F4F7">
+  <script>
+    // Relative paths need the trailing slash: /happy-hour -> /happy-hour/
+    // Built on this site's own origin, with leading slashes collapsed: "//other.site" as a path must not send anyone away.
+    var path = location.pathname.replace(/^\/+/, '/');
+    if (!/\/$|\.html$/.test(path)) location.replace(location.origin + path + '/' + location.search + location.hash);
+  </script>
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="top">
+      <div class="top__name">
+        <h1>Happy hour map</h1>
+        <p>San Francisco</p>
+      </div>
+      <div class="clock" id="clock" aria-label="Current Pacific time">
+        <span class="clock__time" id="clock-time">--:--:--</span>
+        <span class="clock__zone">PT</span>
+        <span class="clock__date" id="clock-date"></span>
+      </div>
+      <p class="top__status" id="status" aria-live="polite">Loading the list…</p>
+    </header>
+
+    <section class="mapwrap" aria-label="Map">
+      <div id="map" class="map"></div>
+      <div class="layerbar">
+        <button type="button" class="layerbtn" id="every-place" aria-pressed="false">Every place</button>
+        <!-- Shown only on this computer, when the local Uber Eats file exists (optional, not included). -->
+        <button type="button" class="layerbtn layerbtn--offers" id="offers" aria-pressed="false" hidden>Uber Eats offers</button>
+        <!-- Tips from posts (app/picks.js): Instagram posts by creators you follow, and Reddit threads. -->
+        <button type="button" class="layerbtn layerbtn--picks" id="picks" aria-pressed="false">Picks</button>
+        <button type="button" class="layerbtn layerbtn--plain" id="following-open">Following</button>
+        <span class="layerbar__note" id="every-place-note" hidden></span>
+        <span class="layerbar__note" id="picks-note" hidden></span>
+        <span class="layerbar__note" id="offers-note" hidden></span>
+      </div>
+      <div class="placecard" id="place-card" hidden></div>
+      <div class="originbar">
+        <span id="origin-text">Distances from Union Square</span>
+        <button type="button" class="link" id="origin-change" aria-expanded="false" aria-controls="origin-panel">Change</button>
+      </div>
+      <div class="originpanel" id="origin-panel" hidden>
+        <p class="originpanel__note" id="origin-note"></p>
+        <button type="button" class="btn btn--solid" id="origin-locate">Use my location</button>
+        <label class="originpanel__label" for="origin-select">Or start from</label>
+        <select id="origin-select"></select>
+        <p class="originpanel__hint">You can also press and hold a spot on the map.</p>
+      </div>
+    </section>
+
+    <section class="when" aria-label="Time">
+      <div class="when__days" id="days" role="group" aria-label="Day"></div>
+      <div class="ribbon" id="ribbon" role="slider" tabindex="0" aria-label="Time of day"
+           aria-valuemin="0" aria-valuemax="1435" aria-valuenow="0">
+        <div class="ribbon__bars" id="ribbon-bars" aria-hidden="true"></div>
+        <div class="ribbon__sky" aria-hidden="true"></div>
+        <div class="ribbon__hours" aria-hidden="true">
+          <span style="left:0%">12 am</span><span style="left:25%">6 am</span><span style="left:50%">noon</span><span style="left:75%">6 pm</span>
+        </div>
+        <div class="ribbon__head" id="ribbon-head" aria-hidden="true"><span class="ribbon__label" id="ribbon-label"></span></div>
+      </div>
+      <div class="when__line" id="when-line" hidden>
+        <span id="when-text"></span>
+        <button type="button" class="link" id="back-to-now" hidden>Back to now</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel" aria-label="Deals">
+      <div class="controls">
+        <div class="controls__row" role="group" aria-label="Sort by">
+          <span class="controls__label">Sort by</span>
+          <div class="seg" id="sort"></div>
+        </div>
+        <div class="controls__row" role="group" aria-label="Show">
+          <span class="controls__label">Show</span>
+          <div class="pills" id="filters"></div>
+        </div>
+        <div class="filterpanel" id="filter-panel" hidden></div>
+      </div>
+      <p class="ranking" id="ranking"></p>
+      <ol class="list" id="list"></ol>
+      <footer class="foot">
+        <p id="foot-data"></p>
+        <p>Prices and hours change. Check the venue's page before you go.</p>
+        <button type="button" class="link" id="about-open">About this map</button>
+      </footer>
+    </section>
+  </div>
+
+  <dialog class="about" id="about" aria-labelledby="about-title">
+    <form method="dialog" class="about__close"><button class="btn" aria-label="Close">Close</button></form>
+    <h2 id="about-title">About this map</h2>
+    <p>Happy hours and weekly deals in San Francisco. Everything on it was read from the venue's own website or menu,
+      and every venue links to the page it came from with the date it was checked.</p>
+    <h3>How "best" is decided</h3>
+    <p>The default order is the biggest published discount on food first, then places where only a drink has a
+      comparable price, then the closest to you. It is a ranking of savings, not of taste.</p>
+    <h3>How the discount is worked out</h3>
+    <p>Only from prices the venue publishes: the happy hour price against the regular price for the same item, or a
+      discount the venue states itself, like half off. When a venue does not publish the regular price, the map
+      says so and does not guess. A venue's headline number is its single biggest verified discount on a food item;
+      if no food item can be compared, its biggest drink discount is shown and labelled as a drink.</p>
+    <h3>Price</h3>
+    <p id="about-tiers"></p>
+    <h3>Time and distance</h3>
+    <p>All times are Pacific. "Live" comes from the clock, and updates on its own. Distances are straight lines,
+      not walking routes. Your location is used in this browser only and is never sent anywhere.</p>
+    <h3>Every place</h3>
+    <p>The "Every place" switch adds every named restaurant, cafe, bar and fast food place that volunteers have put
+      on OpenStreetMap, as plain dots once you zoom in. They are not deals and are never ranked: OpenStreetMap knows
+      that a place exists, not what it charges. A happy hour typed in by a volunteer is shown as unchecked.</p>
+    <div id="about-offers" hidden>
+      <h3>Uber Eats offers</h3>
+      <p>On this computer only. Delivery offers as Uber Eats showed them in a few searches on one day, placed by
+        matching each listing's name and street to the map. They are not happy hours, are never ranked, and can
+        differ from one search to the next. They are not part of the public page.</p>
+    </div>
+    <h3>Picks</h3>
+    <p>A pick is a tip from a post: an Instagram post by a creator you follow, or a Reddit thread. You add it with
+      the post's link, the place it is about and a note in your own words. Picks are never ranked and never count
+      as a deal, because nobody has checked them with the venue. This page does not read Instagram or Reddit; it
+      only links to the post. What you add under Following is saved in this browser and nowhere else.</p>
+    <div id="about-recheck-block" hidden>
+      <h3>Is a deal still on?</h3>
+      <p id="about-recheck"></p>
+    </div>
+    <h3>What has not been checked</h3>
+    <p id="about-method"></p>
+    <h3>Credits</h3>
+    <p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
+      contributors, drawn with <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>.
+      Addresses were placed with OpenStreetMap's Nominatim. Type: Bricolage Grotesque and Atkinson Hyperlegible Next.</p>
+    <details class="about__later">
+      <summary>Map provider (for later)</summary>
+      <p>To try Google Maps, save a browser key here and open this page with <code>?map=google</code>. The key
+        stays in this browser.</p>
+      <label for="google-key">Google Maps key</label>
+      <input id="google-key" type="password" autocomplete="off" spellcheck="false">
+      <div class="about__keyrow">
+        <button type="button" class="btn" id="google-key-save">Save key</button>
+        <button type="button" class="btn" id="google-key-clear">Forget key</button>
+        <span id="google-key-state"></span>
+      </div>
+    </details>
+  </dialog>
+
+  <dialog class="about following" id="following" aria-labelledby="following-title">
+    <form method="dialog" class="about__close"><button class="btn" aria-label="Close">Close</button></form>
+    <h2 id="following-title">Following</h2>
+    <p>Creators you follow for food, and the posts of theirs you want on the map. Saved in this browser only.
+      This page never reads Instagram or Reddit: you paste the link, and the map links back to the post.</p>
+
+    <h3>Creators</h3>
+    <form class="following__form" id="creator-form">
+      <label for="creator-input">Instagram handle or profile link</label>
+      <div class="following__line">
+        <input id="creator-input" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@name">
+        <button class="btn btn--solid">Follow</button>
+      </div>
+      <p class="following__error" id="creator-error" role="alert" hidden></p>
+    </form>
+    <ul class="following__list" id="creator-list"></ul>
+
+    <h3 id="pick-form-title">Add a pick</h3>
+    <form class="following__form" id="pick-form">
+      <label for="pick-link">Link to the Instagram post or Reddit thread</label>
+      <input id="pick-link" type="text" inputmode="url" autocapitalize="none" autocomplete="off" spellcheck="false" placeholder="https://www.instagram.com/reel/…">
+      <label for="pick-by" id="pick-by-label">Whose post, if the link does not say</label>
+      <input id="pick-by" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@name">
+      <label for="pick-place">Which place is it about?</label>
+      <input id="pick-place" type="search" autocomplete="off" spellcheck="false" placeholder="Start typing a name">
+      <div class="following__places" id="pick-places" role="group" aria-label="Matching places"></div>
+      <label for="pick-said">What it says, in your words</label>
+      <input id="pick-said" type="text" maxlength="280" autocomplete="off" placeholder="$2 tacos on Tuesdays">
+      <p class="following__error" id="pick-error" role="alert" hidden></p>
+      <div class="following__line">
+        <button class="btn btn--solid">Add the pick</button>
+        <span class="following__hint">No place yet? Add it anyway and place it later.</span>
+      </div>
+    </form>
+
+    <h3>Your picks</h3>
+    <ul class="following__list" id="pick-list"></ul>
+
+    <div class="following__line following__file">
+      <button type="button" class="btn" id="picks-export">Save as a file</button>
+      <label class="btn" for="picks-import">Load a file</label>
+      <input id="picks-import" type="file" accept="application/json,.json" hidden>
+      <span class="following__hint" id="picks-file-note"></span>
+    </div>
+  </dialog>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "sf-happy-hour-map",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node tools/validate.mjs app/data/deals.json",
+    "serve": "node tools/serve.mjs",
+    "build": "node tools/build.mjs"
+  }
+}

@@ -1,0 +1,959 @@
+{
+ "at": "2026-12-04",
+ "time": "23:28 PT",
+ "method": "A script fetched each deal's source page once and looked for the words and prices the deal was read from. It shows whether the venue's page still says it. It is not a visit or a phone call.",
+ "counts": {
+  "confirmed": 111,
+  "partly": 0,
+  "not_found": 0,
+  "unreadable": 6,
+  "blocked": 1,
+  "unreachable": 0
+ },
+ "results": {
+  "a-mano": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "ace-wasabi": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 8,
+    "of": 8
+   }
+  },
+  "anina": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 2,
+    "of": 2
+   }
+  },
+  "b-star": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "bar-49": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "bar-49-monday": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 0
+   }
+  },
+  "bar-49-tuesday": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "bar-49-wednesday": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 0
+   }
+  },
+  "bar-crudo": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "barcha": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 6
+   }
+  },
+  "beretta-divisadero": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 2,
+    "of": 3
+   }
+  },
+  "beretta-valencia": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 2,
+    "of": 2
+   }
+  },
+  "blackbird-bar": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "brass-tacks": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "carlottas-cocktail-and-wine-bar": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 3
+   }
+  },
+  "catch-seafood": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "catch-seafood-weekly": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 0
+   }
+  },
+  "cha-cha-cha": {
+   "status": "unreadable",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 5
+   }
+  },
+  "chao-pescao": {
+   "status": "unreadable",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 5
+   }
+  },
+  "chotto-matte": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 6,
+    "of": 6
+   }
+  },
+  "churchill": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "colibri-mexican-bistro": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "comstock-saloon": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "crab-house-at-pier-39": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 5,
+    "of": 5
+   }
+  },
+  "cubita": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 2,
+    "of": 2
+   }
+  },
+  "curio": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 2,
+    "of": 5
+   }
+  },
+  "delarosa-downtown": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "delarosa-marina": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "destapas": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "e-and-o-kitchen-and-bar": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 7,
+    "of": 7
+   }
+  },
+  "epic-steak": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 5,
+    "of": 5
+   }
+  },
+  "equal-parts": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 4,
+    "of": 4
+   }
+  },
+  "fifty-vara": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 5
+   }
+  },
+  "fior-ditalia": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 5,
+    "of": 5
+   }
+  },
+  "fiorella-clement": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 5
+   }
+  },
+  "fiorella-noe-valley": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 4
+   }
+  },
+  "fiorella-polk": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 5
+   }
+  },
+  "fiorella-sunset": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 4
+   }
+  },
+  "fire-ice": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 4,
+    "of": 4
+   }
+  },
+  "flores": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 6,
+    "of": 6
+   }
+  },
+  "fog-harbor-fish-house": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 6,
+    "of": 6
+   }
+  },
+  "fogo-de-chao": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "francos-latin-table": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 7,
+    "of": 7
+   }
+  },
+  "garibaldis": {
+   "status": "unreadable",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 5
+   }
+  },
+  "goat-hill-pizza": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "golden-gate-tap-room": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "good-good-culture-club": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 2
+   }
+  },
+  "harborview-restaurant-and-bar": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 5,
+    "of": 5
+   }
+  },
+  "hard-rock-cafe": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "harrys-bar": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "heritage-restaurant-and-bar": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 6
+   }
+  },
+  "horsefeather": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 5
+   }
+  },
+  "hot-johnnies": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "inovino": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 0
+   }
+  },
+  "izakaya-sozai": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 6,
+    "of": 6
+   }
+  },
+  "joujou": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 4
+   }
+  },
+  "king-lees-chinese": {
+   "status": "blocked",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 4
+   }
+  },
+  "la-mar": {
+   "status": "unreadable",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 6
+   }
+  },
+  "lao-table": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "laszlo": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "le-central": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 4
+   }
+  },
+  "little-shucker": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "lost-and-found": {
+   "status": "unreadable",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 6
+   }
+  },
+  "madarae": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 6,
+    "of": 6
+   }
+  },
+  "mezcalito-monday": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "mezcalito-tuesday": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "mezcalito-wednesday": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 0
+   }
+  },
+  "mission-rock-resort": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 4
+   }
+  },
+  "momos": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "mortons-the-steakhouse": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 5,
+    "of": 5
+   }
+  },
+  "mothership": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 2,
+    "of": 2
+   }
+  },
+  "mr-digbys": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 5
+   }
+  },
+  "novy": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 2,
+    "of": 2
+   }
+  },
+  "osha-thai-embarcadero": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 6
+   }
+  },
+  "ozumo": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 6
+   }
+  },
+  "pabu-izakaya": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 4
+   }
+  },
+  "pacific-catch-9th-avenue": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 1
+   }
+  },
+  "palm-house": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 4
+   }
+  },
+  "park-chalet": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 7,
+    "of": 7
+   }
+  },
+  "patriot-house": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "perbacco": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 5
+   }
+  },
+  "pinsa-rossa": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "poesia-osteria-italiana": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 5,
+    "of": 5
+   }
+  },
+  "ppq-dungeness-island": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 6,
+    "of": 6
+   }
+  },
+  "quik-dog": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 0
+   }
+  },
+  "r-and-g-lounge": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 7
+   }
+  },
+  "roaming-goat": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 6,
+    "of": 6
+   }
+  },
+  "sabor-gaucho-prime-brazilian-steakhouse": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "san-francisco-brewing-co": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "santeria": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "scomas": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 6,
+    "of": 6
+   }
+  },
+  "scopo-divino": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 0
+   }
+  },
+  "sens": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 8
+   }
+  },
+  "sorella": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 3
+   }
+  },
+  "starbelly": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 5,
+    "of": 5
+   }
+  },
+  "stk-san-francisco": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "sunset-cantina": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 0
+   }
+  },
+  "swig": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 0
+   }
+  },
+  "tacko": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "tacko-weekly": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 2,
+    "of": 2
+   }
+  },
+  "tacobar-sf": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 6
+   }
+  },
+  "tacolicious-marina": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "tacolicious-mission": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 3
+   }
+  },
+  "taisho": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 4,
+    "of": 4
+   }
+  },
+  "tataki": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "the-third-floor": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 8,
+    "of": 8
+   }
+  },
+  "the-vault-steakhouse": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 6
+   }
+  },
+  "tratto": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 4,
+    "of": 4
+   }
+  },
+  "tropisueno": {
+   "status": "unreadable",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 5
+   }
+  },
+  "turtle-tower": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 4,
+    "of": 4
+   }
+  },
+  "underdogs-tres": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 1,
+    "of": 1
+   }
+  },
+  "ungrafted": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 6
+   }
+  },
+  "violets-tavern": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 5,
+    "of": 5
+   }
+  },
+  "wanjai-restaurant-and-bar": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 4
+   }
+  },
+  "waterbar": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 3,
+    "of": 3
+   }
+  },
+  "wildseed": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 4,
+    "of": 4
+   }
+  },
+  "wipeout-bar-and-grill": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 8,
+    "of": 8
+   }
+  },
+  "zeitgeist": {
+   "status": "confirmed",
+   "at": "2026-12-04",
+   "prices": {
+    "found": 0,
+    "of": 0
+   }
+  }
+ }
+}

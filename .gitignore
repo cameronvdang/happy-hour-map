@@ -1,0 +1,6 @@
+dist/
+# Optional local delivery-offer data stays on this computer.
+local/
+app/data/offers-ubereats.json
+# Picks gathered by tools/reddit_picks.mjs stay on this computer until you choose to publish them.
+app/data/picks-reddit.json
