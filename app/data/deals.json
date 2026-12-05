@@ -431,7 +431,7 @@
       "source_quote": "mon-fri 5-6pm, dine-in only",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Pan-Asian (Burmese, Thai, Chinese, Japanese), so cuisine is Other. The Visit page says 'Happy hour Monday to Friday, 5 to 6pm' and 'Dinner every night', but the footer hours on every page list Mon, Wed, Thu, Fri, Sat, Sun with no Tuesday, so Tuesday is left out. Happy hour starters are one $8 line; portion sizes versus dinner are not printed.",
+      "confidence_note": "The site says Monday to Friday, but its opening hours list no Tuesday, so Tuesday is left out. Happy hour portion sizes are not stated.",
       "yelp_url": "https://www.yelp.com/biz/b-star-san-francisco-2"
     },
     {
@@ -513,7 +513,7 @@
       "source_quote": "Tuesday – Friday Open Until 6pm",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "The line before the quote reads 'Monday – All Day'. Start times come from the opening hours in the page footer (Mon-Thurs 4PM-12AM, Fri 12PM-12AM).",
+      "confidence_note": "Monday is all day. Start times on other days are the bar's opening times.",
       "yelp_url": "https://www.yelp.com/biz/bar49-san-francisco"
     },
     {
@@ -559,7 +559,7 @@
       "source_quote": "Mondays $5 Off Shepherds Pie",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Listed under 'Food specials – all day'. The lines before the quote read 'Mondays $5 Off Shepherds Pie' and 'Tuesdays $13 Burgers'. Each deal runs on its own day only; see the item names.",
+      "confidence_note": "An all-day food special on this day only.",
       "offer": "Monday shepherd's pie",
       "yelp_url": "https://www.yelp.com/biz/bar49-san-francisco"
     },
@@ -606,7 +606,7 @@
       "source_quote": "Tuesdays $13 Burgers",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Listed under 'Food specials – all day'. The lines before the quote read 'Mondays $5 Off Shepherds Pie' and 'Tuesdays $13 Burgers'. Each deal runs on its own day only; see the item names.",
+      "confidence_note": "An all-day food special on this day only.",
       "offer": "Tuesday burgers",
       "yelp_url": "https://www.yelp.com/biz/bar49-san-francisco"
     },
@@ -653,7 +653,7 @@
       "source_quote": "Wednesdays $3 Off All Flatbreads",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Listed under 'Food specials – all day'. The lines before the quote read 'Mondays $5 Off Shepherds Pie' and 'Tuesdays $13 Burgers'. Each deal runs on its own day only; see the item names.",
+      "confidence_note": "An all-day food special on this day only.",
       "offer": "Wednesday flatbreads",
       "yelp_url": "https://www.yelp.com/biz/bar49-san-francisco"
     },
@@ -1399,7 +1399,7 @@
       "source_quote": "Happy Hour: Tuesday – Friday 3 PM – 5 PM",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "The venue's happy hour menu page (https://carlottassf.com/happy-hour/, where the prices are) is headed 'MONDAY – FRIDAY 3 PM – 5 PM', but the home page says 'Happy Hour: Tuesday – Friday 3 PM – 5 PM' and the hours of operation start on Tuesday, so the narrower Tuesday to Friday is used. The home page describes it as a cocktail and wine bar in Nob Hill with small plates (inside Hotel Julian).",
+      "confidence_note": "The happy hour menu says Monday to Friday, but the home page says Tuesday to Friday and the bar is closed Monday, so Tuesday to Friday is shown. Inside Hotel Julian.",
       "yelp_url": "https://www.yelp.com/biz/carlottas-cocktail-and-wine-bar-san-francisco"
     },
     {
@@ -1455,7 +1455,7 @@
       "source_quote": "Happy Hour at Catch | Friday–Sunday, 3–6 p.m. Enjoy $10 cocktails, $10 house wine by the glass",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "'Small bites available' is stated with no prices, so no food item is recorded. The homepage repeats the same days, times and prices.",
+      "confidence_note": "The site also says small bites are available, with no prices.",
       "yelp_url": "https://www.yelp.com/biz/catch-san-francisco-4"
     },
     {
@@ -1617,7 +1617,7 @@
       "script_cannot_read": "The times and prices are on a picture of the menu.",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "The times and prices are on a picture of the menu, not in text.",
+      "confidence_note": "The times and prices are on a picture of the menu.",
       "yelp_url": "https://www.yelp.com/biz/cha-cha-cha-san-francisco-4"
     },
     {
@@ -1737,7 +1737,7 @@
       "source_quote": "Tuesday thru Friday 3pm to 6pm",
       "cross_check_url": "https://www.theinfatuation.com/san-francisco/guides/best-happy-hour-san-francisco",
       "checked": "2026-12-04",
-      "confidence_note": "The menu is a picture. It is the PNG behind the 'Download PDF' button on the Happy Hour tab of the menus page (https://media-cdn.getbento.com/accounts/6874679fc2197a6e285d1503f54ae488/media/p4aPNLsmSqyVi9JhbzFr_Chao%20Pescao%20Happy%20Hour.png), clearly legible; the quote is read from that picture, so a text search of the menus page will NOT find it. Regular prices are from the Lunch and Dinner tab of the same menus page; same dish names and descriptions, portion sizes not stated. The Infatuation guide dated Dec 3, 2026 lists the same days and times.",
+      "confidence_note": "The happy hour menu is a picture. Regular prices are from the lunch and dinner menu; portion sizes are not stated.",
       "script_cannot_read": "The times and prices are on a picture of the menu.",
       "yelp_url": "https://www.yelp.com/biz/chao-pescao-san-francisco"
     },
@@ -1939,7 +1939,7 @@
       "source_quote": "HAPPY HOUR DAILY 4pm-7pm",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Drinks only. The line under the quote reads '$10 cocktails, $9 wines, $6 beers'. Address is printed on the homepage as '198 CHURCH ST @ MARKET, SAN FRANCISCO, CA 94114'.",
+      "confidence_note": "Drinks only.",
       "yelp_url": "https://www.yelp.com/biz/churchill-san-francisco-3"
     },
     {
@@ -2060,7 +2060,7 @@
       "source_quote": "Only at the Bar | Monday - Friday | 3 - 6 pm",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Home page also says 'Happy Hour Mon - Fri 3pm - 6pm'. Regular food prices are from the dinner menu page and drink prices from the drinks menu page, same item names and descriptions; portion sizes are not printed on either menu. The three draft beers are $8 each on the drinks menu, but it does not say draft or bottle, so no regular price is recorded for them.",
+      "confidence_note": "Portion sizes are not stated on either menu. The draft beers have no regular price to compare.",
       "yelp_url": "https://www.yelp.com/biz/colibri-mexican-bistro-san-francisco"
     },
     {
@@ -2478,7 +2478,7 @@
       "source_quote": "THURSDAY - FRIDAY | 5pm-7pm",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Happy hour and regular prices are on the same menus page (dinner and cocktail sections). Deviled eggs are '$2 each' at happy hour against $14 for a plate at dinner; not recorded because the plate count is not printed. The restaurant can close for private buyouts (it is attached to The Chapel music venue).",
+      "confidence_note": "Deviled eggs are $2 each at happy hour. The restaurant can close for private events (it is attached to The Chapel).",
       "yelp_url": "https://www.yelp.com/biz/curio-san-francisco"
     },
     {
@@ -2820,7 +2820,7 @@
       "source_quote": "MONDAY - THURSDAY 3PM-5PM",
       "cross_check_url": "https://destapas.com/specials",
       "checked": "2026-12-04",
-      "confidence_note": "The happy hour menu is a tab ('Happy Hour') on the venue's food menu page; its text is in the page HTML but hidden until the tab is clicked. Six $6 tapas are listed (also Madrid aperitivo and truffle bikini). Regular drink prices are from the venue's drinks menu page. Opening hours on the home page: Mon-Fri 11 AM to 9 PM, Sat 1 PM to 9 PM, closed Sunday.",
+      "confidence_note": "Six $6 tapas are on the happy hour menu. Closed Sunday.",
       "yelp_url": "https://www.yelp.com/biz/destapas-san-francisco"
     },
     {
@@ -3169,7 +3169,7 @@
       "source_quote": "Tuesdays to Thursdays | 4 PM - 6 PM",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Second line on the page reads 'Fridays to Sundays | 3 PM - 5 PM'. All menus are on one page (/menus/); regular prices are from its Dinner and Drinks sections. Closed Monday.",
+      "confidence_note": "Friday to Sunday it runs 3 to 5 pm. Closed Monday.",
       "yelp_url": "https://www.yelp.com/biz/equal-parts-san-francisco-4"
     },
     {
@@ -3394,7 +3394,7 @@
       "source_quote": "Monday - Friday (3:30pm - 5:30pm)",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "In the page source the quote has a line break and doubled spaces ('Monday -  Friday\\n(3:30pm -  5:30pm)'), so matching needs whitespace normalising. The home page gives dinner hours as every day 4:00pm - 9:00pm, so happy hour starts before dinner service. The happy hour page also prints 'Wine $3 OFF' and 'Well Drinks $3 OFF' next to $15 and $12 in a layout too ambiguous to record. Regular Espresso Martini price is from the Beer // Cocktails tab of the same menu page.",
+      "confidence_note": "Happy hour starts before dinner service (dinner is from 4 pm). The page also mentions $3 off wine and well drinks, without clear prices.",
       "yelp_url": "https://www.yelp.com/biz/fior-d-italia-san-francisco-4"
     },
     {
@@ -3608,7 +3608,7 @@
       "source_quote": "MON, TUES & THURS",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "The source is a text PDF linked as 'Happy hour menu' under 'Noe Valley location' on https://www.fiorella-sf.com/menus; the time '5PM - 6PM' is on the line after the quote, then '(Dine-In Only)'. Regular prices are from the Noe Valley dinner and beverage PDFs; the menus do not say whether happy hour portions are the same size. Wednesday is not included.",
+      "confidence_note": "Noe Valley location, dine-in only, not on Wednesday. The menus do not say whether happy hour portions are the same size.",
       "yelp_url": "https://www.yelp.com/biz/fiorella-noe-san-francisco"
     },
     {
@@ -3939,7 +3939,7 @@
       "source_quote": "MON - FRI 12-5PM",
       "cross_check_url": "https://happyhourfriends.com/ca/san-francisco",
       "checked": "2026-12-04",
-      "confidence_note": "The page prints 'JOIN US FOR HAPPY HOUR!' directly above 'MON - FRI 12-5PM' and the prices. No regular prices are published on the page for these items, so none are recorded; only the wine line states a discount ($2 off). The page gives the address only as Pier 39 (second floor, bay end) with no street number or ZIP.",
+      "confidence_note": "At Pier 39, second floor. The site publishes no regular prices for these items; only wine states a discount ($2 off).",
       "yelp_url": "https://www.yelp.com/biz/fire-ice-san-francisco-4"
     },
     {
@@ -4390,7 +4390,7 @@
       "source_quote": "Monday to Friday 3:00 PM to 5:00 PM dine in only.",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "The happy hour menu is a tab on the menu page (the text is in the page source). The home page footer says only 'Monday - Sunday: 11am - 9pm Happy hour: 3pm - 5pm' with no days for the happy hour; the menu's Monday to Friday is used. Regular food prices are from the Lunch and Dinner tabs of the same page (same names and descriptions); regular drink prices from the drinks page.",
+      "confidence_note": "The home page gives the time without days; the menu says Monday to Friday.",
       "yelp_url": "https://www.yelp.com/biz/francos-latin-table-san-francisco-2"
     },
     {
@@ -4501,7 +4501,7 @@
       "source_quote": "5pm – 6pm Tuesday – Friday",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "The menu is a picture. It reads '5pm - 6pm, Tuesday - Friday'; the page's own text only says to come to the bar and '*BAR ONLY*', so the quote does not carry the days or times. Image: https://images.squarespace-cdn.com/content/v1/53ac71dbe4b0236127579231/05a07770-9b33-4c31-ac17-8be92dc77978/Happy+hour+menu+11.28.26.png . Regular prices are typed text on the dinner and drink menu pages. Caesar and chopped salads are $10 at happy hour and $10 for a small on the dinner menu, so not listed. The address is on Presidio Ave near Sacramento St; the venue calls the area Presidio Heights. 6% is added for San Francisco health and business costs.",
+      "confidence_note": "Bar only. The menu is a picture. Caesar and chopped salads cost the same as a small at dinner, so they are left out. A 6% San Francisco surcharge is added.",
       "script_cannot_read": "The times and prices are on a picture of the menu.",
       "yelp_url": "https://www.yelp.com/biz/garibaldis-san-francisco-2"
     },
@@ -4647,7 +4647,7 @@
       "source_quote": "Monday-Friday: 3PM-6PM",
       "cross_check_url": "https://happyhourfriends.com/ca/san-francisco",
       "checked": "2026-12-04",
-      "confidence_note": "The homepage prints 'Monday-Friday: 3PM-6PM' directly above the 'HAPPY HOUR' heading and its prices, and hours of operation of Monday-Thursday 4:00pm-12:00am, Friday 12:00pm-2:00am, so the Monday-Thursday window is narrowed to start at 4. Regular prices from the food page, which repeats the happy hour prices.",
+      "confidence_note": "The site says Monday to Friday from 3 pm, but the bar opens at 4 pm Monday to Thursday, so those days start at 4.",
       "yelp_url": "https://www.yelp.com/biz/golden-gate-tap-room-san-francisco"
     },
     {
@@ -5169,7 +5169,7 @@
       "source_quote": "Wed-Sun 4-5:30pm",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Days and drink prices are on the happy hour drinks page; food prices are on https://www.heritagerestaurantbar.com/happy-hour-bar-bites, which gives the time (4pm-5:30pm) but no days. Regular prices come from the dinner and drinks PDFs that the venue's own Dinner and Wine, Beer & Cocktails pages embed (heritage-menus.pages.dev). Garlic fries are $10 on both menus, so not listed as a deal.",
+      "confidence_note": "The food page gives the time but no days; the days are from the drinks page. Garlic fries cost the same on both menus, so they are left out.",
       "yelp_url": "https://www.yelp.com/biz/heritage-restaurant-and-bar-san-francisco"
     },
     {
@@ -5369,7 +5369,7 @@
       "source_quote": "Everyday 1:00 pm- 7:00 pm.",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "The happy hour and the regular prices are on the same food menu page. 'Extended hours in celebration of the opening' suggests the 1-7 pm window may be shortened later. Opening hours on the homepage: Mon closed, Tue-Sun 11:00 AM - 8:00 PM, so Monday is left out. The page lists Moscow Mule at $20 in the happy hour section, which looks like a typo and is not recorded.",
+      "confidence_note": "The site calls these extended hours for the opening, so the window may get shorter. Closed Monday.",
       "yelp_url": "https://www.yelp.com/biz/hot-johnnie-s-smokehouse-san-francisco-13"
     },
     {
@@ -5429,7 +5429,7 @@
       "source_quote": "Happy Hour! 25% off everything",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Italian wine bar with a kitchen. The specials page lists the same happy hour under each of the seven days, each with '03:00 PM - 05:00 PM' in a separate element right after the quoted line, so the quote carries the deal but not the time. Home page hours show it opens at 3:00 PM every day.",
+      "confidence_note": "Italian wine bar with a kitchen. Opens at 3 pm every day.",
       "yelp_url": "https://www.yelp.com/biz/inovino-san-francisco"
     },
     {
@@ -5543,7 +5543,7 @@
       "source_quote": "Monday–Thursday | 5:00 PM – 6:30 PM",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Regular prices are from the venue's regular menu, which is a published Google Doc embedded on https://www.izakayasozai.com/menu/ (that page itself was last modified in 2023, but the embedded document is live and has no date). Piece counts are printed only on the regular menu, so the happy hour portions could be smaller. Also on the happy hour menu: small hot sake $7, large hot sake $14, ramen + 5pc gyoza combo $23. The quote uses en dashes. Opening hours: Sunday to Thursday 5 to 9 pm.",
+      "confidence_note": "Happy hour portions may be smaller: piece counts are printed only on the regular menu. Also: small hot sake $7, large $14, ramen and gyoza combo $23.",
       "yelp_url": "https://www.yelp.com/biz/izakaya-sozai-san-francisco"
     },
     {
@@ -5649,94 +5649,8 @@
       "source_quote": "Tue–Sun | 4:00pm–6:00pm",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Days and times are on the Hours & Location page; prices are on https://www.joujousf.com/menu/happy-hour/ and https://www.joujousf.com/menus/. The quoted line sits directly under the bold heading 'Happy Hour' in the Hours block (the next block, 'Bar & Raw Bar', reads 'Tue–Sun | 4:00pm' with no end time); the heading is left out of the quote because a line break separates it. The dashes are en dashes. The home page metadata also says 'Open Tuesday through Sunday from 4 PM with happy hour until 6'. A 20% service charge is added to all checks.",
+      "confidence_note": "A 20% service charge is added to all checks.",
       "yelp_url": "https://www.yelp.com/biz/joujou-san-francisco"
-    },
-    {
-      "id": "king-lees-chinese",
-      "name": "King Lee's Chinese",
-      "address": "1426 Fillmore St, San Francisco, CA 94115",
-      "lat": 37.783208,
-      "lng": -122.432295,
-      "geocode": {
-        "source": "nominatim",
-        "precision": "house",
-        "matched": "Popeyes, 1426, Fillmore Street, Fillmore District, Western Addition, San Francisco, California, 94115, United States",
-        "checked": "2026-12-05"
-      },
-      "neighborhood": "Fillmore",
-      "cuisine": "Chinese",
-      "kind": "standing_deal",
-      "website": "https://www.kinglees.com/",
-      "windows": [
-        {
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri"
-          ],
-          "start": "11:00",
-          "end": "15:00",
-          "note": "Lunch specials, served with white rice."
-        }
-      ],
-      "deals": [
-        {
-          "item": "Lunch special: General Tsao's Chicken",
-          "category": "food",
-          "hh_price": 12.5,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null,
-          "note": "Served with white rice; over fried rice or chow mein add $3.50."
-        },
-        {
-          "item": "Lunch special: Kung Pao Chicken",
-          "category": "food",
-          "hh_price": 12.5,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null
-        },
-        {
-          "item": "Lunch special: Roast Duck",
-          "category": "food",
-          "hh_price": 13.49,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null
-        },
-        {
-          "item": "Lunch special: Mongolian Beef",
-          "category": "food",
-          "hh_price": 13.5,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null
-        },
-        {
-          "item": "Lunch special: House Special (chicken, beef and prawns)",
-          "category": "food",
-          "hh_price": 14.5,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null
-        }
-      ],
-      "source_url": "https://www.kinglees.com/93a90j4y/restaurant/order-online?menu=LUNCH+MENU&category=Lunch+Specials",
-      "source_quote": "Mon.-Fri.: 11:00 am.-3:00p.m. Served with White Rice.",
-      "cross_check_url": null,
-      "checked": "2026-12-04",
-      "confidence_note": "A weekday lunch special menu, not a happy hour. The page also prints 'Available: Monday - Friday From: 11:00 AM - 3:00 PM'. No regular prices recorded: the all-day entrees are a different portion without rice. The menu is rendered by JavaScript on an ordering platform that answered automated requests with HTTP 429, so it was read in a browser; a plain fetch may not see the quote.",
-      "script_cannot_read": "The ordering site draws its menu with JavaScript and turns scripts away.",
-      "yelp_url": "https://www.yelp.com/biz/king-lees-chinese-restaurant-san-francisco-4"
     },
     {
       "id": "la-mar",
@@ -5852,7 +5766,7 @@
       "script_cannot_read": "The happy hour menu only appears after pressing \"More menus\" on the page.",
       "cross_check_url": null,
       "checked": "2026-12-01",
-      "confidence_note": "Portions at happy hour are not stated, so food has no regular price here.",
+      "confidence_note": "Happy hour portion sizes are not stated, so food has no regular price here.",
       "yelp_url": "https://www.yelp.com/biz/la-mar-san-francisco-4"
     },
     {
@@ -5981,7 +5895,7 @@
       "source_quote": "MONDAY – FRIDAY 5PM – 7PM | ALL DAY ON FRIDAYS",
       "cross_check_url": "https://www.theinfatuation.com/san-francisco/guides/best-happy-hour-san-francisco",
       "checked": "2026-12-04",
-      "confidence_note": "Cuisine is Laotian/Thai (no matching category, so 'Other'). The homepage repeats the times ('Monday – Friday: 5pm – 7pm', 'ALL DAY HAPPY HOUR EVERY FRIDAY'); closed Saturday and Sunday. The 'Taste of Laos' platter is left out because the happy hour page prints $39.95 and the menu page prints $38. No regular prices recorded: the dinner menu has similar dishes at about twice the price but nothing says the portions match. The Infatuation guide dated Dec 3, 2026 lists the same times.",
+      "confidence_note": "Closed Saturday and Sunday; Friday is all day. The dinner menu has similar dishes at about twice the price, but nothing says the portions match.",
       "yelp_url": "https://www.yelp.com/biz/laotable-san-francisco"
     },
     {
@@ -6160,7 +6074,7 @@
       "source_quote": "Happy Hour: Mon - Sat, 4:30pm - 6:00pm (AT THE BAR ONLY)",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Days and times are in the site footer; prices are from the happy hour menu PDF linked on https://www.lecentralbistro.com/menus (https://www.lecentralbistro.com/_files/ugd/327a93_bb93000fec9e40eca665054786e345ed.pdf, file created 2026-07-15, which prints '4:30PM - 6:00PM AT THE BAR ONLY'). No regular prices recorded because the happy hour bites look like smaller portions of dinner items. The menu adds a 6% surcharge. The site is built on Wix; today a fetch with a browser-style User-Agent returned a short placeholder page, while curl's and python-requests' default User-Agent returned the full HTML containing the quote.",
+      "confidence_note": "At the bar only. The bites look like smaller portions of dinner items, so no regular prices are shown. A 6% surcharge is added.",
       "yelp_url": "https://www.yelp.com/biz/le-central-san-francisco-2"
     },
     {
@@ -6327,7 +6241,7 @@
       "script_cannot_read": "Both menus are pictures.",
       "cross_check_url": "https://www.theinfatuation.com/san-francisco/guides/best-happy-hour-san-francisco",
       "checked": "2026-12-04",
-      "confidence_note": "The happy hour menu says Sunday from 4 pm, but the bar's hours say it opens at 5 pm on Sundays, so Sunday starts at 5 here. Both menus are pictures.",
+      "confidence_note": "The menu says Sunday from 4 pm, but the bar opens at 5 pm on Sundays, so Sunday starts at 5 here. Both menus are pictures.",
       "yelp_url": "https://www.yelp.com/biz/lost-and-found-san-francisco"
     },
     {
@@ -6437,7 +6351,7 @@
       "source_quote": "Tuesday through Friday, 4 pm to 7 pm",
       "cross_check_url": "https://happyhourfriends.com/ca/san-francisco",
       "checked": "2026-12-04",
-      "confidence_note": "Beneath Salesforce Park. Happy hour and regular prices are both on the menu page (Bar, Kitchen and Happy Hour sections), same item names. The homepage and hours page repeat 'Happy Hour Tuesday through Friday 4 pm to 7 pm'.",
+      "confidence_note": "Beneath Salesforce Park.",
       "yelp_url": "https://www.yelp.com/biz/madarae-san-francisco"
     },
     {
@@ -6869,7 +6783,7 @@
       "source_quote": "Power Hour: Sunday - Friday 5PM - 6:30PM",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Morton's calls it 'Power Hour'. The Power Hour menu tab on the same page says 'Sun - Fri OPEN - 6:30PM'; the restaurant opens at 5:00 PM on those days, so both agree. Regular prices are from the Bar 12-21 menu tab on the same page: same item names and the same calorie counts, so the same portions. Wine is $9 (6oz) / $12 (9oz); beer $5.50-$6.50.",
+      "confidence_note": "Morton's calls it Power Hour. Same portions as the bar menu. Wine is $9 (6 oz) or $12 (9 oz); beer $5.50 to $6.50.",
       "yelp_url": "https://www.yelp.com/biz/mortons-the-steakhouse-san-francisco"
     },
     {
@@ -6961,7 +6875,7 @@
       "source_quote": "WEEKDAYS UNTIL 8PM",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Drinks only; no kitchen seen on the site. The start time is not printed: it is the opening time from the homepage (Tuesday-Thursday 4pm-midnight, Friday 4pm-2am, closed Mondays), so Monday is left out. The venue describes itself as 'Mission District'; the address is south of Cesar Chavez, on the Bernal Heights side. House cocktails are $15 on the same menu, but the happy hour drinks are different items.",
+      "confidence_note": "Drinks only. The start is the bar's opening time. Closed Monday. The happy hour drinks are different items from the $15 house cocktails.",
       "yelp_url": "https://www.yelp.com/biz/mothership-san-francisco"
     },
     {
@@ -7079,7 +6993,7 @@
       "source_quote": "monday – thursday 4 – 6pm",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "The next line on the page reads 'friday – sunday 2:30 – 6pm'. Regular prices are from the dinner menu on the same page (burger there lists smoked american cheese, happy hour lists white american). The same page also has a separate Saturday and Sunday 2:30-5pm afternoon menu with $10 drink specials and a $20 burger; not recorded here."
+      "confidence_note": "Friday to Sunday it runs 2:30 to 6 pm. A separate weekend afternoon menu has $10 drinks and a $20 burger."
     },
     {
       "id": "novy",
@@ -7913,7 +7827,7 @@
       "source_quote": "HAPPY HOUR MON-SAT 3-6PM",
       "cross_check_url": "https://happyhourfriends.com/ca/san-francisco",
       "checked": "2026-12-04",
-      "confidence_note": "Published hours: Monday-Friday 11am-10pm, Saturday 11am-7pm, Sunday closed. Regular prices from the venue's Food and Cocktails & Beer pages; portion sizes are not stated on either menu. Totchos are $12 on both menus, so not listed as a deal. No date anywhere on the site.",
+      "confidence_note": "Portion sizes are not stated on either menu. Closed Sunday.",
       "yelp_url": "https://www.yelp.com/biz/patriot-house-san-francisco"
     },
     {
@@ -8025,7 +7939,7 @@
       "source_quote": "3 – 6pm Tuesday – Friday",
       "cross_check_url": "https://happyhourfriends.com/ca/san-francisco",
       "checked": "2026-12-04",
-      "confidence_note": "The quote uses en dashes as on the page; the same page also prints '3:00pm–6:00pm Tuesday – Friday'. Regular pasta prices are from the dinner menu for the same dish name; neither menu states a portion size, so the happy hour plates could be smaller. Footer says the restaurant is opening Mondays in December, but the happy hour page still says Tuesday to Friday.",
+      "confidence_note": "Happy hour plates could be smaller: neither menu states a portion size.",
       "yelp_url": "https://www.yelp.com/biz/perbacco-san-francisco"
     },
     {
@@ -8140,7 +8054,7 @@
       "source_quote": "Available Daily 4:30 - 5:30PM",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "On the page 'Available Daily' and '4:30 - 5:30PM' are on two lines, so the quote spans a line break. Regular prices are from the Lunch | Dinner section of /menus/; portion sizes at happy hour are not stated and may be smaller. Opens 4:30 PM Monday to Thursday, noon Friday to Sunday.",
+      "confidence_note": "Happy hour portions are not stated and may be smaller.",
       "yelp_url": "https://www.yelp.com/biz/pinsa-rossa-san-francisco"
     },
     {
@@ -8366,7 +8280,7 @@
       "source_quote": "Weekdays 4pm - 6pm",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Vietnamese-style roasted crab house. 'Weekdays' is narrowed to Wed-Fri because the hours on the same page show Monday and Tuesday closed. 'Weekdays 4pm - 6pm' sits under the 'Happy Hour Appetizers' heading; the drinks list follows on the same page.",
+      "confidence_note": "The site says weekdays, but it is closed Monday and Tuesday, so Wednesday to Friday is shown.",
       "yelp_url": "https://www.yelp.com/biz/ppq-dungeness-island-san-francisco-san-francisco"
     },
     {
@@ -8432,7 +8346,7 @@
       "source_quote": "Happy Hour: Monday through Friday, 4-6pm",
       "cross_check_url": "https://happyhourfriends.com/ca/san-francisco",
       "checked": "2026-12-04",
-      "confidence_note": "Drinks only: the menu page prints '$3 off wine / $2 off house cocktails / $1 off beer'. At Mission Rock, near Oracle Park. The location page gives the street address without a ZIP code and shows two sets of opening hours (11:30am-10pm daily, and 11:30am-8pm Sun-Wed / 11:30am-9pm Thu-Sat); both cover the 4-6pm window.",
+      "confidence_note": "Drinks only: $3 off wine, $2 off house cocktails, $1 off beer. At Mission Rock, near Oracle Park.",
       "yelp_url": "https://www.yelp.com/biz/quik-dog-san-francisco"
     },
     {
@@ -8544,7 +8458,7 @@
       "source_quote": "MONDAY - FRIDAY 2:30PM - 5:0PM",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "The happy hour page prints the end time with a typo ('5:0PM'). The venue's FAQ page (https://www.rnglounge.com/faq) says 'Monday - Friday (excluding holidays) 2:30pm - 5:00pm', so 17:00 is used. Regular prices read from the venue's HTML full menu (/menus) and drinks menu (/drinks-menu); item names and descriptions match.",
+      "confidence_note": "Not on holidays. The happy hour page has a typo in the end time; the venue's FAQ says 5 pm.",
       "yelp_url": "https://www.yelp.com/biz/r-and-g-lounge-san-francisco"
     },
     {
@@ -8664,7 +8578,7 @@
       "source_quote": "Tuesday–Sunday, 3–5 p.m., also Friday–Saturday, 10–11 p.m.",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Armenian and Georgian wine bar with Mediterranean plates. Happy hour and regular (dinner) prices are both typed out on the menus page; portion sizes are not printed, so happy hour portions may be smaller. A 5% San Francisco fee is added to all bills.",
+      "confidence_note": "Armenian and Georgian wine bar. Happy hour portions may be smaller. A 5% San Francisco fee is added.",
       "yelp_url": "https://www.yelp.com/biz/roaming-goat-san-francisco"
     },
     {
@@ -8776,7 +8690,7 @@
       "source_quote": "Monday – Friday · 3:00 PM – 6:00 PM",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Happy hour items are in the 'Happy Hour' tab of /menu (in the page source, shown after clicking the tab). Regular prices are from the Main Menu and Drinks tabs of the same page. The home page FAQ repeats 'Happy Hour: Monday – Friday · 3:00 PM – 6:00 PM'. The site calls the location Russian Hill (Broadway at Polk).",
+      "confidence_note": "Broadway at Polk.",
       "yelp_url": "https://www.yelp.com/biz/sabor-ga%C3%BAcho-prime-brazilian-steakhouse-san-francisco-2"
     },
     {
@@ -9253,7 +9167,7 @@
       "source_quote": "Happy Hour (Mon-Fri 3:30 - close)",
       "cross_check_url": "https://happyhourfriends.com/ca/san-francisco",
       "checked": "2026-12-04",
-      "confidence_note": "The quote is the navigation link text on the homepage; it links to the happy hour PDF (https://www.sens-sf.com/s/Sens-Happy-Hour-Menu-2026-10-29.pdf), which prints 'Available from 3:30pm–close' and the prices. Homepage hours: Monday-Friday 11:30 AM-2:00 PM and 3:30 PM-10:00 PM. Regular prices from the dinner PDF of the same date. A third-party directory lists 3-6 PM, which does not match the venue's own site; the venue's site is used.",
+      "confidence_note": "The happy hour menu says 3:30 pm to close. Another listing says 3 to 6 pm; the venue's own site is used.",
       "yelp_url": "https://www.yelp.com/biz/sens-restaurant-san-francisco"
     },
     {
@@ -9457,7 +9371,7 @@
       "source_quote": "Monday - Friday 3:30 to 6 pm",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "The Happy Hour tab reads 'Monday - Friday 3:30 to 6 pm' and on the next line 'Sunday 3:30 to 6pm'. Some happy hour snacks (fries $6, arancini $13, olives $8, prosciutto crostini $17) are the same price as on the regular menu, so they are left out.",
+      "confidence_note": "Also Sunday, 3:30 to 6 pm. Snacks that cost the same on the regular menu are left out.",
       "yelp_url": "https://www.yelp.com/biz/starbelly-san-francisco"
     },
     {
@@ -9682,7 +9596,7 @@
       "source_quote": "HAPPY HOUR WED–FRI · 5–7PM 20% OFF THE MENU",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Drink-only bar and music venue, no kitchen found on the site. On the page the quote is three stacked lines ('HAPPY HOUR' / 'WED–FRI · 5–7PM' / '20% OFF THE MENU'); the page's scrolling banner also carries 'HAPPY HOUR WED–FRI 5–7PM · 20% OFF THE MENU'. The site describes the location as 'off Union Square'; 561 Geary is on the Tenderloin / Lower Nob Hill edge.",
+      "confidence_note": "Drinks only: 20% off the menu. On Geary near Union Square.",
       "yelp_url": "https://www.yelp.com/biz/swig-san-francisco"
     },
     {
@@ -9909,7 +9823,7 @@
       "source_quote": "Mon - Fri, 3 - 6",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "The page prints '3 - 6' without am/pm; read as 3 to 6 pm (the venue is open 11 am to 8:30 pm daily). This is Tacobar at California and Fillmore, a different business from Tacko on Fillmore Street. Regular prices from the main menu page (/menus).",
+      "confidence_note": "At California and Fillmore. The page prints \"3 - 6\" without am or pm; read as afternoon.",
       "yelp_url": "https://www.yelp.com/biz/tacobar-san-francisco"
     },
     {
@@ -10230,7 +10144,7 @@
       "source_quote": "Happy Hour : 5:00 pm to 7:00 pm; Tuesdays – Thursday, and Sunday",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Japanese karaoke restaurant with an izakaya-style menu. The happy hour page also lists entrees at $5 to $6 (Kalua Pork Nachos, Kalua Pork Burrito, Jenny's Oxtail Porridge) that are $14 to $17 on the regular menu; those are probably smaller portions, so no regular price is recorded for them. The quote spans two styled spans in the HTML and uses an en dash. Page last modified May 2026, about seven months ago.",
+      "confidence_note": "Japanese karaoke restaurant. $5 to $6 entrees on the happy hour page are probably smaller portions, so they have no regular price here.",
       "yelp_url": "https://www.yelp.com/biz/taisho-san-francisco-3"
     },
     {
@@ -10336,7 +10250,7 @@
       "source_quote": "Our Happy Hour menu is available Everyday from 4:30pm to 6:30pm. Dine-in only.",
       "cross_check_url": "https://www.amysuto.com/desk-of-amy-suto/tataki-sushi-review-best-happy-hour-san-francisco",
       "checked": "2026-12-01",
-      "confidence_note": "The menu page carries no date; its menu data was last saved in July 2025.",
+      "confidence_note": "The menu page carries no date.",
       "yelp_url": "https://www.yelp.com/biz/tataki-san-francisco"
     },
     {
@@ -10449,7 +10363,7 @@
       "source_quote": "7 days a week 3:30PM - 5:30PM",
       "cross_check_url": "https://downtownsf.org/post/happy-hour-sips-and-bites-in-downtown-san-francisco",
       "checked": "2026-12-04",
-      "confidence_note": "In The Jay hotel. On the page '7 days a week' and '3:30PM - 5:30PM' are one heading split by a line break, so a strict text match may need the break treated as a space. The homepage also lists 'Happy Hour 3:30 pm - 5:30 pm' under both Monday - Friday and Saturday & Sunday. Regular prices are from the Lounge menu page (same item names). Also on the happy hour page: cocktails $10, wine $8, beer $6; the lounge page does not list drink prices to compare.",
+      "confidence_note": "In The Jay hotel. Also: cocktails $10, wine $8, beer $6.",
       "yelp_url": "https://www.yelp.com/biz/the-third-floor-san-francisco-2"
     },
     {
@@ -10695,119 +10609,6 @@
       "yelp_url": "https://www.yelp.com/biz/tratto-san-francisco"
     },
     {
-      "id": "tropisueno",
-      "name": "Tropisueño",
-      "address": "75 Yerba Buena Ln, San Francisco, CA 94103",
-      "lat": 37.785429,
-      "lng": -122.404084,
-      "geocode": {
-        "source": "nominatim",
-        "precision": "house",
-        "matched": "Tropisueño, 75, Yerba Buena Lane, South of Market, Tenderloin, San Francisco, California, 94103, United States",
-        "checked": "2026-12-01"
-      },
-      "neighborhood": "SoMa",
-      "cuisine": "Mexican",
-      "kind": "happy_hour",
-      "website": "https://www.tropisueno.com/",
-      "windows": [
-        {
-          "days": [
-            "mon",
-            "tue",
-            "wed",
-            "thu",
-            "fri",
-            "sat",
-            "sun"
-          ],
-          "start": "15:00",
-          "end": "17:00"
-        }
-      ],
-      "deals": [
-        {
-          "item": "HH Taco",
-          "category": "food",
-          "hh_price": 4,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null
-        },
-        {
-          "item": "HH Chicharrones taco",
-          "category": "food",
-          "hh_price": 4,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null
-        },
-        {
-          "item": "HH Chips & salsa",
-          "category": "food",
-          "hh_price": 3,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null
-        },
-        {
-          "item": "HH Guacamole",
-          "category": "food",
-          "hh_price": 7,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null
-        },
-        {
-          "item": "HH Ceviche",
-          "category": "food",
-          "hh_price": 7,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null
-        },
-        {
-          "item": "HH Flautas",
-          "category": "food",
-          "hh_price": 7,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null
-        },
-        {
-          "item": "HH Nachos",
-          "category": "food",
-          "hh_price": 8,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null
-        },
-        {
-          "item": "HH Churros",
-          "category": "food",
-          "hh_price": 5,
-          "regular_price": null,
-          "regular_price_source_url": null,
-          "pct_off_stated": null,
-          "amount_off_stated": null
-        }
-      ],
-      "source_url": "https://www.tropisueno.com/",
-      "source_quote": "Our Happy Hour is Every Day from 3-5pm!",
-      "script_cannot_read": "The site sits behind a bot check and turns scripts away.",
-      "cross_check_url": null,
-      "checked": "2026-12-01",
-      "confidence_note": "",
-      "yelp_url": "https://www.yelp.com/biz/tropisueño-san-francisco-10"
-    },
-    {
       "id": "turtle-tower",
       "name": "Turtle Tower",
       "address": "220 California St, San Francisco, CA 94111",
@@ -10919,7 +10720,7 @@
       "source_quote": "Everyday From 2pm - 5pm",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "The source is a text PDF linked as 'DOWNLOAD happy hour MENU' on https://www.turtletowersf.com/menu. Its text is letter-spaced ('E v e r y d a y  F r o m  2 p m  -  5 p m'), so an automatic text match may need spaces removed. The file is the FiDi menu and its footer lists both the FiDi and Marina (3145 Fillmore St) locations; this record is for FiDi only. Regular drink prices are from the menu web page, regular food prices from the FiDi menu PDF.",
+      "confidence_note": "Financial District location only.",
       "yelp_url": "https://www.yelp.com/biz/turtle-tower-san-francisco-14"
     },
     {
@@ -11298,7 +11099,7 @@
       "source_quote": "Every day, 5 PM to 6 PM",
       "cross_check_url": null,
       "checked": "2026-12-04",
-      "confidence_note": "Happy hour and regular prices are both on the venue's own static pages with identical item names and descriptions. Portion sizes are not stated on either page. The site gives the street address without a ZIP code. Venue opens at 5 PM daily, so happy hour is the first hour of service.",
+      "confidence_note": "Portion sizes are not stated. Opens at 5 pm, so happy hour is the first hour of service.",
       "yelp_url": "https://www.yelp.com/biz/wanjai-restaurant-and-bar-san-francisco-2"
     },
     {

@@ -6,8 +6,8 @@
   "confirmed": 111,
   "partly": 0,
   "not_found": 0,
-  "unreadable": 6,
-  "blocked": 1,
+  "unreadable": 5,
+  "blocked": 0,
   "unreachable": 0
  },
  "results": {
@@ -459,14 +459,6 @@
     "of": 4
    }
   },
-  "king-lees-chinese": {
-   "status": "blocked",
-   "at": "2026-12-04",
-   "prices": {
-    "found": 0,
-    "of": 4
-   }
-  },
   "la-mar": {
    "status": "unreadable",
    "at": "2026-12-04",
@@ -873,14 +865,6 @@
    "prices": {
     "found": 4,
     "of": 4
-   }
-  },
-  "tropisueno": {
-   "status": "unreadable",
-   "at": "2026-12-04",
-   "prices": {
-    "found": 0,
-    "of": 5
    }
   },
   "turtle-tower": {

@@ -4,7 +4,7 @@ A map of happy hours and food deals in San Francisco. It runs on your own comput
 
 Made by Cameron Dang ([@cameron_._dang](https://www.instagram.com/cameron_._dang/)).
 
-**Heads up:** an AI agent read the 118 deals (at 111 places) from each venue's own website on Dec 1 to 4, 2026.
+**Heads up:** an AI agent read the 116 deals (at 109 places) from each venue's own website on Dec 1 to 4, 2026.
 Nobody phoned or visited. They will go out of date. Every deal links to its source, so check before you go.
 
 ## Run it
