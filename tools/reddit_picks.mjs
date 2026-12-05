@@ -1,31 +1,38 @@
 #!/usr/bin/env node
 // Finds the places San Francisco food threads on Reddit name most, and writes them as picks for this computer.
 //
+//   node tools/reddit_picks.mjs                         search and read Reddit through Agent Reach, then count
 //   node tools/reddit_picks.mjs --from threads.json     count places in threads you already have (no network)
-//   node tools/reddit_picks.mjs                         fetch through Reddit's API, then count
-//   options: --min-threads 2   --dry (print, write nothing)
+//   node tools/reddit_picks.mjs --api                   use Reddit's own Data API instead (needs a Reddit app)
+//   options: --min-threads 2   --per-search 10   --dry (print, write nothing)
 //
-// Fetching uses Reddit's own Data API and nothing else: no page scraping, no logged-in cookies. It needs an app
-// you register yourself at https://www.reddit.com/prefs/apps (type "script"), given to this tool as environment
-// variables, never written into a file in this repo:
-//   REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, and REDDIT_USERNAME (Reddit asks for it in the User-Agent).
-// Reddit's free tier is for personal, non-commercial use; read its Data API terms before using this for more.
+// Agent Reach (github.com/Panniantong/Agent-Reach) is a command-line program that lets an agent search and read
+// the public web. Install it once, from its GitHub release (the PyPI package of the same name is something else):
+//   uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip
+// This tool runs it with `--backend public-web`: public pages only, no Reddit login, no cookies, no key.
+//
+// --api uses an app you register at https://www.reddit.com/prefs/apps (type "script"), given as environment
+// variables, never written into a file: REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USERNAME. Not tried yet.
 //
 // --from takes [{ id, subreddit, title, url, score, text, comments: [{ text, score }] }], so threads gathered
 // another way can be counted by the same rules.
 //
 // Writes app/data/picks-reddit.json (git-ignored, left out of the built site) and local/reddit-picks-<date>.md,
 // a list to read. A count of mentions is a lead, not a deal: nothing here is checked with a venue.
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { pacificParts } from '../app/logic.js';
 import { candidates, rankPlaces, toPicks } from './picks_rules.mjs';
+import { parseThread, searchUrls } from './agent_reach_rules.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const args = process.argv.slice(2);
 const option = (name, fallback = null) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : fallback; };
 const dry = args.includes('--dry');
 const minThreads = Number(option('--min-threads', 2));
+const perSearch = Number(option('--per-search', 10));
 
 const SUBREDDITS = ['AskSF', 'sanfrancisco', 'bayarea', 'SFFood'];
 const SEARCHES = ['happy hour', 'best food deals', 'cheap eats'];
@@ -35,11 +42,54 @@ const PAUSE_MS = 1100; // under 60 requests a minute, well inside the free tier'
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const today = (() => { const p = pacificParts(Date.now()); return `${p.year}-${String(p.month).padStart(2, '0')}-${String(p.day).padStart(2, '0')}`; })();
 
+// What to ask Agent Reach's Reddit search. It searches all of Reddit, so each one names the city.
+const QUESTIONS = [
+  'San Francisco happy hour', 'best happy hour in SF', 'SF happy hour food deals', 'San Francisco cheap eats',
+  'best food deals San Francisco', 'San Francisco oyster happy hour', 'SF late night happy hour', 'happy hour Mission District SF',
+];
+const run = promisify(execFile);
+
+async function agentReach(args) {
+  try {
+    const { stdout } = await run('agent-reach', [...args, '--backend', 'public-web'], { maxBuffer: 32 * 1024 * 1024, timeout: 90_000 });
+    return JSON.parse(stdout);
+  } catch (error) {
+    if (error.code === 'ENOENT') {
+      console.error('Agent Reach is not installed. Install it with\n'
+        + '  uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip\n'
+        + 'Or pass --from <threads.json>, or --api to use a Reddit app.');
+      process.exit(2);
+    }
+    // Agent Reach prints its answer as JSON even when it fails.
+    try { return JSON.parse(error.stdout); } catch { return { ok: false, error: { message: error.message } }; }
+  }
+}
+
+async function fetchWithAgentReach() {
+  const found = [];
+  for (const q of QUESTIONS) {
+    const result = await agentReach(['reddit', 'search', q, '--limit', String(perSearch)]);
+    if (!result.ok) console.warn(`search skipped "${q}": ${result.error?.message ?? 'no answer'}`);
+    found.push(result);
+    await sleep(PAUSE_MS);
+  }
+  const urls = searchUrls(found);
+  console.log(`${urls.length} threads found; reading them…`);
+  const threads = [];
+  for (const url of urls) {
+    const result = await agentReach(['reddit', 'read', url]);
+    const thread = result.ok ? parseThread({ ...result.items?.[0], url }) : null;
+    if (thread) threads.push(thread); else console.warn(`skipped ${url}: ${result.error?.message ?? 'not a thread'}`);
+    await sleep(PAUSE_MS);
+  }
+  return threads;
+}
+
 async function fetchThreads() {
   const { REDDIT_CLIENT_ID: id, REDDIT_CLIENT_SECRET: secret, REDDIT_USERNAME: user } = process.env;
   if (!id || !secret || !user) {
     console.error('No Reddit app set up. Register a "script" app at https://www.reddit.com/prefs/apps, then run this with\n'
-      + 'REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET and REDDIT_USERNAME set in the environment. Or pass --from <threads.json>.');
+      + 'REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET and REDDIT_USERNAME set in the environment. Or drop --api to use Agent Reach.');
     process.exit(2);
   }
   const agent = `node:sf-happy-hour-map:0.1 (by /u/${user})`;
@@ -86,7 +136,8 @@ async function fetchThreads() {
 }
 
 const from = option('--from');
-const threads = from ? JSON.parse(readFileSync(from, 'utf8')) : await fetchThreads();
+const threads = from ? JSON.parse(readFileSync(from, 'utf8')) : args.includes('--api') ? await fetchThreads() : await fetchWithAgentReach();
+if (option('--save')) writeFileSync(option('--save'), `${JSON.stringify(threads, null, 1)}\n`);
 const { venues } = JSON.parse(readFileSync(`${root}app/data/deals.json`, 'utf8'));
 const { places } = JSON.parse(readFileSync(`${root}app/data/places-osm.json`, 'utf8'));
 const ranked = rankPlaces(threads, candidates(venues, places));

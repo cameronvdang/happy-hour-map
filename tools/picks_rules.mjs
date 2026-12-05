@@ -1,7 +1,7 @@
 // Rules for bringing picks in from outside (app/picks.js says what a pick is). No network in this file.
 //
 //  - Reddit: given threads somebody fetched, count which known places they name. tools/reddit_picks.mjs does
-//    the fetching, through Reddit's own API.
+//    the fetching, through Agent Reach's public-web route (or Reddit's own API with --api).
 //  - Instagram: read the "saved posts" file from Instagram's own "Download your information" export.
 //
 // Tests: test/picks-tools.test.mjs.
@@ -17,7 +17,7 @@ const ORDINARY = new Set(`mission castro marina sunset richmond haight market va
   kitchen tavern saloon lounge cafe coffee pizza sushi ramen tacos burger burgers grill diner bistro cantina
   happy hour cheap great amazing street place spot china japan thai india mexico italy france paris tokyo
   sunday monday tuesday wednesday thursday friday saturday golden gate ocean beach park church pearl royal
-  starbucks subway chipotle`.split(/\s+/));
+  starbucks subway chipotle the and for good luck best hole wall little big old new`.split(/\s+/));
 
 const phrase = (tokens) => ` ${tokens.join(' ')} `;
 const plain = (text) => String(text ?? '').normalize('NFKD').replace(/[̀-ͯ]/g, '');
@@ -55,14 +55,19 @@ export function candidates(venues = [], places = []) {
 /** The keys of the candidates a text names. A one-word name has to be written with a capital, as a name. */
 export function mentioned(text, list) {
   const raw = plain(text);
-  const words = phrase(nameTokens(raw));
+  let words = phrase(nameTokens(raw));
   const found = new Set();
-  for (const c of list) {
-    if (!words.includes(phrase(c.tokens))) continue;
+  // Longest names first, and each one found is taken out of the text, so "Pancho Villa" does not also count
+  // for a place called "Villa".
+  for (const c of [...list].sort((a, b) => b.tokens.length - a.tokens.length)) {
+    const name = phrase(c.tokens);
+    if (!words.includes(name)) continue;
     if (c.tokens.length === 1) {
       const [t] = c.tokens;
       // "Beretta" or "BERETTA", not "beretta".
       if (!new RegExp(`(^|[^A-Za-z])${t[0].toUpperCase()}(${t.slice(1)}|${t.slice(1).toUpperCase()})([^A-Za-z]|$)`).test(raw)) continue;
+    } else {
+      words = words.split(name).join(' | ');
     }
     found.add(c.key);
   }

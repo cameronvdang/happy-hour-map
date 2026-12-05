@@ -95,3 +95,23 @@ test('they become picks waiting for a place, for the chosen creators only when s
   assert.deepEqual(some.picks.map((p) => p.by), ['@sf.foodie']);
   assert.deepEqual(some.creators.map((c) => c.handle), ['sf.foodie']);
 });
+
+// Found on the first real run (49 threads, Dec 5, 2026).
+test('a name inside a longer name the text also gives is not counted on its own', () => {
+  const two = candidates([], [
+    { id: 'a', name: 'Villa', lat: 37.76, lng: -122.42 },
+    { id: 'b', name: 'Pancho Villa', lat: 37.765, lng: -122.42 },
+  ]);
+  const found = (text) => [...mentioned(text, two)].map((k) => two.find((c) => c.key === k).name).sort();
+  assert.deepEqual(found('Pancho Villa has the best burrito'), ['Pancho Villa']);
+  assert.deepEqual(found('Villa is fine, Pancho Villa is better'), ['Pancho Villa', 'Villa']);
+});
+
+test('a name made only of everyday words is not searched for', () => {
+  const some = candidates([], [
+    { id: 'a', name: 'Good Luck', lat: 37.76, lng: -122.42 },
+    { id: 'b', name: 'Hole in the Wall', lat: 37.77, lng: -122.41 },
+    { id: 'c', name: 'Good Luck Dim Sum', lat: 37.78, lng: -122.46 },
+  ]);
+  assert.deepEqual(some.map((c) => c.name), ['Good Luck Dim Sum']);
+});

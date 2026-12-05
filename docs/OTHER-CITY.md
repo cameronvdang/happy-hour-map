@@ -20,8 +20,8 @@ The rule: a discount is shown only when the venue publishes both prices, or stat
 
 - `node tools/import_instagram_saved.mjs saved_posts.json` reads the saved-posts file from Instagram's own
   "Download your information" export (choose JSON). Load the file it makes under Following.
-- `node tools/reddit_picks.mjs` counts the places Reddit food threads name, through Reddit's own API. The top of
-  the file says how to set it up. It has only been run on made-up threads.
+- `node tools/reddit_picks.mjs` counts the places Reddit food threads name. Change `QUESTIONS` near the top to
+  your city. It reads public threads through Agent Reach; `--api` uses a Reddit app of your own instead.
 
 ## Hosting
 
